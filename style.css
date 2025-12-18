@@ -1,0 +1,40 @@
+@charset "UTF-8";
+/* CSS Document */
+body { 
+background-color:#e0adff;
+font-family:Helvetica;
+}
+
+h1 {
+font-size:50px;
+font-family:Helvetica;
+color: darkred;
+text-align: center
+}
+
+h2 {
+font-size:30px;
+color:darkslateblue;
+font-family:Helvetica;
+text-align: center;
+}
+
+img {
+max-width: 287px;
+height: 426px;
+grid-column-gap: 20px;
+}
+
+.boite {
+background-color:#e0adff;	
+}
+
+.portrait {
+max-width: 400px;
+height: auto;
+}
+
+.araignée {
+max-width: 550px;
+height: 402px;
+}
